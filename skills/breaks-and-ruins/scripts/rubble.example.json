@@ -1,0 +1,8 @@
+{"room": [0, 0, 8, 8], "floor": 0,
+ "piles": [{"name": "west", "x": 0, "z": 3.2, "along": [0, 1], "inward": [1, 0], "spread": 0.6, "out": 1.0, "count": 46},
+           {"name": "north", "x": 5.9, "z": 8, "along": [1, 0], "inward": [0, -1], "spread": 0.5, "out": 0.7, "count": 28}],
+ "walls": [{"origin": [0, 0], "along": [0, 1], "inward": [1, 0], "length": 8},
+           {"origin": [8, 0], "along": [0, 1], "inward": [-1, 0], "length": 8},
+           {"origin": [0, 8], "along": [1, 0], "inward": [0, -1], "length": 8},
+           {"origin": [0, 0], "along": [1, 0], "inward": [0, 1], "length": 8, "gaps": [[3.9, 5.3]]}]
+}

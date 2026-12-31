@@ -1,0 +1,5 @@
+{
+  "writable_dirs": ["Assets/Game/", "Docs/"],
+  "writable_files": [],
+  "blocked_ext": [".unity", ".prefab", ".asset", ".meta"]
+}

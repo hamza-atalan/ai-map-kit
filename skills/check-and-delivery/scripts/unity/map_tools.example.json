@@ -1,0 +1,11 @@
+{
+  "rootName": "Map",
+  "groupPrefix": "",
+  "playerStartName": "PlayerStart",
+  "walkPathName": "WalkPath",
+  "reportDir": "MapReports",
+  "exportDir": "SceneExport",
+  "scenePath": "Assets/Scenes/Map.unity",
+  "height": 1.8, "radius": 0.35, "stepOffset": 0.4, "slopeLimit": 45, "jumpHeight": 0.9,
+  "anchorName": "", "overlayHalf": 30, "overlayCameraHeight": 300
+}

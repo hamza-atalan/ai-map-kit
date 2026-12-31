@@ -1,0 +1,11 @@
+{
+ "scene": "Assets/Room/Room.unity", "ceiling": "ceiling", "skipShaders": ["Set/Flame"], "colliderSuffix": "_collider",
+ "report": "Work/room_check.txt", "shotFolder": "Shots",
+ "start": {"x": 4.0, "y": 1.2},
+ "limit": {"x0": -3, "z0": -5, "x1": 11, "z1": 11},
+ "inside": [{"x0": 0, "z0": 0, "x1": 8, "z1": 8}, {"x0": 3.3, "z0": -2.7, "x1": 4.7, "z1": 0.1}],
+ "targets": [{"name": "southwest corner", "x": 1, "z": 1}, {"name": "middle", "x": 4, "z": 4}, {"name": "passage", "x": 4, "z": -1.4}],
+ "plug": {"x": 4.0, "y": 1.0, "z": -0.35}, "plugSize": {"x": 2.0, "y": 2.0, "z": 0.1}, "plugTarget": "passage",
+ "shots": [{"name": "01_overview", "x": 7, "z": 1, "look": {"x": 2, "y": 1.3, "z": 6}, "fov": 70},
+           {"name": "02_wall_foot", "x": 6.4, "z": 4.6, "look": {"x": 8, "y": 0.1, "z": 4.6}, "fov": 50}]
+}

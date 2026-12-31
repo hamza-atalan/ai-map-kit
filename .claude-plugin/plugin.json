@@ -1,0 +1,9 @@
+{
+  "name": "ai-map-kit",
+  "version": "0.2.0",
+  "description": "AI skills for building game maps in Unity: stone breaks, weathering, rocks, light and checks.",
+  "author": {
+    "name": "hamza-atalan"
+  },
+  "license": "MIT"
+}
