@@ -15,3 +15,16 @@ OpenGameArt textures, license CC0 (one of the licenses offered on the pages):
 - https://opengameart.org/content/handpainted-stone-tile-textures
 
 Pictures 7-8 were taken in the engine. Pictures 1-5 come from the script's own ray tracer, not from a game engine.
+
+## The map pictures
+
+`map_castle_and_dome.jpg`, `map_gate_giants.jpg`, `map_cells.jpg` and `map_painted_dome.jpg` are screenshots of the map
+this kit grew out of (Unity 6, URP). The map was made before the kit. They are here to look at only: they are not under
+the MIT license, and neither the map nor any store file is in this repository.
+
+Asset Store packs seen in the pictures, or used as a base for textures and rock shapes:
+- Fantasy Worlds (TriForge Assets)
+- Blocky Cliff Formations (Ravibio)
+- Hand Painted Nature Kit LITE (Silver Cats)
+- Free Stylized Textures (Game Buffs)
+- Skybox panoramas (TheKnightShift)

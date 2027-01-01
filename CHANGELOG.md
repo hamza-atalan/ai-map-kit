@@ -1,6 +1,7 @@
 # Changelog
 
 ## Documentation (no new version)
+- Pictures of the map the kit grew out of, with credits.
 - English-only, shorter README; friendlier CONTRIBUTING; issue and pull request templates.
 
 ## 0.2.0

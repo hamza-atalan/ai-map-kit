@@ -4,7 +4,10 @@
 
 A Claude Code plugin with skills, scripts and checks for building game maps in Unity with AI.
 
-![A stone test room in Unity](examples/7_room_southeast.jpg)
+![A ruined castle on a rock above a broken stone dome](examples/map_castle_and_dome.jpg)
+
+*The map this kit grew out of: a castle, its valley and a four-storey dungeon.
+[More pictures](#the-map-behind-the-kit)*
 
 ## What it does
 
@@ -13,6 +16,27 @@ along the real joints of its texture, softening and weathering the places where 
 props and light, and checking the result. A new problem becomes a new card and, where possible, a new check.
 
 ![A break along the joints of an ashlar wall](examples/2_ashlar_side.jpg)
+
+## The map behind the kit
+
+**This map was not made with one prompt.** It took about two weeks of daily work, more than 300 commits and 140 work
+reports: sketches and choices, grey models, walking through every part, throwing work away and building it again.
+Claude Code wrote the scripts and built the scene; a person decided what looked right. The skills were written along the
+way, each time a problem was solved, and became this kit in the end.
+
+So do not expect a castle from a single sentence. The kit saves you from solving the same problems again. The design,
+the choices and the patience are still yours.
+
+| The gate | The cells | The dungeon dome |
+|---|---|---|
+| ![Stone giants carry a broken balcony above the castle gate](examples/map_gate_giants.jpg) | ![Two floors of barred cells inside the castle](examples/map_cells.jpg) | ![A painted dome with a chandelier](examples/map_painted_dome.jpg) |
+
+Most of the models were generated with our own scripts. Some props, base textures and rock scans come from Asset Store
+packs, which are **not** part of this repository: see [credits](examples/README.md#the-map-pictures).
+
+A small room made with the kit itself, using only CC0 textures:
+
+![A stone test room in Unity](examples/7_room_southeast.jpg)
 
 ## Install
 
@@ -83,7 +107,8 @@ New wall textures, map styles and checks are welcome: see [CONTRIBUTING.md](CONT
 
 ## License
 
-[MIT](LICENSE). The textures in the example pictures have their own license: see [examples](examples/README.md).
+[MIT](LICENSE). The textures in the example pictures have their own license, and the `map_*` pictures are not under
+MIT: see [examples](examples/README.md).
 
 Not affiliated with or endorsed by Anthropic or Unity.
 

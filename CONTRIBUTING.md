@@ -42,7 +42,8 @@ Nothing about a method is added without proof.
 - Other people's content that you have no right to give under MIT.
 - Values from someone else's project, personal names or computer paths.
 
-Textures used in example pictures must have a free license; name the source in [examples](examples/README.md).
+Textures used in example pictures must have a free license; name the source in [examples](examples/README.md). The
+`map_*` screenshots of the original map are the only exception.
 
 ## License
 
