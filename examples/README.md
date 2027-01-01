@@ -18,9 +18,9 @@ Pictures 7-8 were taken in the engine. Pictures 1-5 come from the script's own r
 
 ## The map pictures
 
-`map_castle_and_dome.jpg`, `map_gate_giants.jpg`, `map_cells.jpg` and `map_painted_dome.jpg` are screenshots of the map
-this kit grew out of (Unity 6, URP). The map was made before the kit. They are here to look at only: they are not under
-the MIT license, and neither the map nor any store file is in this repository.
+The 12 `map_*.jpg` files, shown in the [gallery](GALLERY.md), are screenshots of the map this kit grew out of (Unity 6,
+URP). The map was made before the kit. They are here to look at only: they are not under the MIT license, and neither the
+map nor any store file is in this repository.
 
 Asset Store packs seen in the pictures, or used as a base for textures and rock shapes:
 - Fantasy Worlds (TriForge Assets)

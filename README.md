@@ -7,7 +7,7 @@ A Claude Code plugin with skills, scripts and checks for building game maps in U
 ![A ruined castle on a rock above a broken stone dome](examples/map_castle_and_dome.jpg)
 
 *The map this kit grew out of: a castle, its valley and a four-storey dungeon.
-[More pictures](#the-map-behind-the-kit)*
+[See all 12 pictures](examples/GALLERY.md)*
 
 ## What it does
 
@@ -30,6 +30,8 @@ the choices and the patience are still yours.
 | The gate | The cells | The dungeon dome |
 |---|---|---|
 | ![Stone giants carry a broken balcony above the castle gate](examples/map_gate_giants.jpg) | ![Two floors of barred cells inside the castle](examples/map_cells.jpg) | ![A painted dome with a chandelier](examples/map_painted_dome.jpg) |
+
+**[See all 12 pictures](examples/GALLERY.md)**
 
 Most of the models were generated with our own scripts. Some props, base textures and rock scans come from Asset Store
 packs, which are **not** part of this repository: see [credits](examples/README.md#the-map-pictures).
